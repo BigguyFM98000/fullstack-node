@@ -8,10 +8,10 @@ const {
 	deleteTask,
 } = require("../controllers/tasks.controller.js");
 
-router.get("/tasks", getAllTasks);
-router.get("/tasks/:id", getOneTask);
-router.post("/tasks", createNewTask);
-router.put("/tasks/:id", editTask);
-router.delete("/tasks/:id", deleteTask);
+router.get("/", getAllTasks);
+router.get("/:id", getOneTask);
+router.post("/", createNewTask);
+router.put("/:id", editTask);
+router.delete("/:id", deleteTask);
 
 module.exports = router;
